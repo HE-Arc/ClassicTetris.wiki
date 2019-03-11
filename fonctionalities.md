@@ -1,4 +1,7 @@
-Game :
+## Game:
+- Gère les événements entre la logique et le graphique
+
+## GameLogic :
 - Grid[10,24]
 - Affichage :
     - Score
@@ -8,8 +11,16 @@ Game :
     - Statistique des Tetrominoes
 - Suppression des lignes
 - Vitesse de déplacement des pièces (niveau actuel)
-Tetrominoes :
+
+## Tetrominoes :
 - Génération des formes
 - Rotation
 - Déplacement vertical
-Menus
+- Prévisualisation des pièces
+- Sons : Bruitage musique
+
+## Menus:
+- Départ à un niveau supérieur
+
+## Fonctiononalitées optionelle :
+- Multiplayer: bonus/malus
