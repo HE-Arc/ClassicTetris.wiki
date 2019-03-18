@@ -1,3 +1,7 @@
+# ClassicTetris
+
+ClassicTetris a pour but d'être un clone du Tetris original de 1984. Les fonctionnalités de base du jeu doivent être fournies, ainsi que certaines supplémentaire, notamment :
+
 ## Game:
 - Gère les événements entre la logique et le graphique
 
